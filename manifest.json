@@ -1,0 +1,10 @@
+{
+  "name": "GameNoel",
+  "short_name": "GameNoel",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#091a2e",
+  "theme_color": "#c62828",
+  "icons": []
+}
